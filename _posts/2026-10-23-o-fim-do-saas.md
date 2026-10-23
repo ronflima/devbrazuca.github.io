@@ -7,7 +7,7 @@ author: ronaldo
 categories: [tecnologia]
 ---
 
-Tenho visto muita gente falando sobre o /Fim do SaaS/, com o avanço da inteligência artificial. Afinal, copiar uma aplicação nunca
+Tenho visto muita gente falando sobre o _Fim do SaaS_, com o avanço da inteligência artificial. Afinal, copiar uma aplicação nunca
 esteve tão fácil. Mas só isso é suficiente?
 
 Tenho uma visão algo diferente que traz um novo ângulo à discussão.
