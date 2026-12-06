@@ -4,6 +4,7 @@ title: "Trabalho não-planejado"
 subtitle: "O assassino silencioso"
 image: "https://images.pexels.com/photos/12461375/pexels-photo-12461375.jpeg"
 author: ronaldo
+featured: true
 categories: [Empreendedorismo]
 ---
 
