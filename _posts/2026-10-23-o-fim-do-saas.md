@@ -4,7 +4,7 @@ title: "O fim do SaaS"
 subtitle: "Será que a habilidade de copiar um SaaS é suficiente?"
 image: "https://images.pexels.com/photos/15588869/pexels-photo-15588869.jpeg"
 author: ronaldo
-categories: [tecnologia]
+categories: [Tecnologia]
 ---
 
 Tenho visto muita gente falando sobre o _Fim do SaaS_, com o avanço da inteligência artificial. Afinal, copiar uma aplicação nunca
