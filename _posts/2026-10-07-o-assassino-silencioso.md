@@ -4,7 +4,7 @@ title: "Trabalho não-planejado"
 subtitle: "O assassino silencioso"
 image: "https://images.pexels.com/photos/12461375/pexels-photo-12461375.jpeg"
 author: ronaldo
-categories: [empreendedorismo]
+categories: [Empreendedorismo]
 ---
 
 Já tive minha startup, já passei por várias e também trabalhei para grandes empresas. Mas uma coisa é comum em quase todos os
