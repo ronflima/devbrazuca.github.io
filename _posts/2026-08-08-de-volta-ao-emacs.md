@@ -4,7 +4,7 @@ title: "De volta ao bom e velho Emacs"
 subtitle: "Ou como os editores modernos matam a produtividade"
 image: "https://cdn.terminaltrove.com/m/6821b9d4-58a3-415d-8918-25718e22d606.png"
 author: ronaldo
-categories: [programação]
+categories: [Programação]
 ---
 
 Depois de um bom tempo usando VSCode e depois o Cursor, eis que volto para o bom e velho Emacs. E aqui está um pouco do porque estou

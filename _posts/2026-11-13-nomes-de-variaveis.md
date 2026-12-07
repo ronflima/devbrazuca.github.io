@@ -4,7 +4,7 @@ title: "Nomes de variáveis"
 subtitle: "Vamos falar de escopo?"
 image: "https://images.pexels.com/photos/37227160/pexels-photo-37227160.jpeg"
 author: ronaldo
-categories: [programação]
+categories: [Programação]
 ---
 
 Devemos usar nomes descritivos para as variáveis do nosso código para que o mesmo seja claro. Esta é uma das afirmações que não deve
